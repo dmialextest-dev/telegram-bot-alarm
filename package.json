@@ -1,1 +1,18 @@
-ннг
+{
+  "name": "telegram-mindfulness-bot",
+  "version": "1.0.0",
+  "description": "Telegram бот для практики осознанности",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "sqlite3": "^5.1.7",
+    "node-cron": "^3.0.3",
+    "dotenv": "^16.4.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
